@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-orchid-bg: #F8EEF6;
+  --color-orchid: #E7B0DE;
+  --color-eggplant: #400849;
+  --color-signal: #FF5A0A;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  background-color: #F8EEF6;
+  color: #400849;
+}
+
+/* Custom Scrollbar styled with Deep Eggplant & Orchid Pink */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1DCED;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E7B0DE;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #400849;
+}
+
+/* Touch-friendly target helper */
+.touch-target {
+  min-height: 40px;
+  min-width: 40px;
+}
+
+/* Subtle hover lift effect for cards */
+.hover-lift {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+/* Clean input & button resets */
+input, select, textarea, button {
+  font-family: inherit;
+}

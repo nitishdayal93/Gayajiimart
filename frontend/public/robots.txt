@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Allow: /shop
+Allow: /categories
+Allow: /category/
+Allow: /product/
+Allow: /about
+Allow: /contact
+
+Disallow: /admin/
+Disallow: /account
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /wishlist
+Disallow: /notifications
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://gayajiimart.com/sitemap.xml
+

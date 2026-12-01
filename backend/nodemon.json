@@ -1,0 +1,21 @@
+{
+  "watch": [
+    "server.js",
+    "controllers",
+    "routes",
+    "middleware",
+    "models",
+    "config",
+    "services"
+  ],
+  "ignore": [
+    "tests/*",
+    "scripts/*",
+    "uploads/*",
+    "*.test.js",
+    "node_modules/*",
+    ".git/*"
+  ],
+  "delay": "1000"
+}
+

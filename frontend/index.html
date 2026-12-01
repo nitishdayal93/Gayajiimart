@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaya Jii Mart — Gaya Ka Apna Online Mart</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              orchid: {
+                50: '#FDF8FC',
+                100: '#F8EEF6',
+                200: '#F1DCED',
+                300: '#E7B0DE', // Pastel Orchid Pink
+                400: '#DD92D1',
+                500: '#CE70C0',
+                600: '#B852A7',
+              },
+              eggplant: {
+                50: '#FBF5FC',
+                100: '#F3E5F5',
+                200: '#E2C2E7',
+                300: '#CA94D3',
+                600: '#6E147D',
+                700: '#560B63',
+                800: '#400849', // Deep Eggplant Violet
+                900: '#2E0535',
+                950: '#1D0322',
+              },
+              signal: {
+                50: '#FFF5EE',
+                100: '#FFE7D6',
+                200: '#FFCAA8',
+                300: '#FFA470',
+                400: '#FF7B38',
+                500: '#FF5A0A', // Signal Orange
+                600: '#E64800',
+                700: '#C23800',
+                800: '#992B00',
+              },
+              emerald: {
+                50: '#F8EEF6',
+                100: '#F1DCED',
+                200: '#E7B0DE',
+                300: '#DD92D1',
+                400: '#CE70C0',
+                500: '#FF5A0A',
+                600: '#FF5A0A',
+                700: '#400849',
+                800: '#400849',
+                900: '#2E0535',
+                950: '#1D0322',
+              },
+              amber: {
+                50: '#FFF5EE',
+                100: '#FFE7D6',
+                200: '#FFCAA8',
+                300: '#FFA470',
+                400: '#FF7B38',
+                500: '#FF5A0A',
+                600: '#E64800',
+                700: '#C23800',
+              }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8EEF6] text-[#400849] font-sans antialiased selection:bg-[#FF5A0A] selection:text-white">
+    <div id="root">
+      <style>
+        @keyframes gjmPulse { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+        .gjm-sk { animation: gjmPulse 1.4s ease-in-out infinite; background: #e9d7e6; border-radius: 14px; }
+        .gjm-wrap { max-width: 1280px; margin: 0 auto; padding: 16px; font-family: system-ui, -apple-system, sans-serif; }
+        .gjm-nav { background: #ffffff; border-bottom: 1px solid #f1dced; height: 68px; display: flex; align-items: center; }
+        .gjm-nav-in { max-width: 1280px; width: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+        .gjm-hero { height: 340px; background: linear-gradient(90deg, #2B0532, #400849); border-radius: 0; padding: 40px 16px; }
+        .gjm-cats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 24px; }
+        .gjm-prods { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 28px; }
+        @media (min-width: 640px) { .gjm-cats { grid-template-columns: repeat(3, 1fr); } .gjm-prods { grid-template-columns: repeat(3, 1fr); } }
+        @media (min-width: 1024px) { .gjm-cats { grid-template-columns: repeat(5, 1fr); } .gjm-prods { grid-template-columns: repeat(4, 1fr); } }
+      </style>
+      <div class="gjm-nav">
+        <div class="gjm-nav-in">
+          <div class="gjm-sk" style="width:140px;height:36px;"></div>
+          <div class="gjm-sk" style="flex:1;max-width:480px;height:40px;border-radius:999px;"></div>
+          <div style="display:flex;gap:10px;">
+            <div class="gjm-sk" style="width:38px;height:38px;border-radius:999px;"></div>
+            <div class="gjm-sk" style="width:76px;height:38px;border-radius:999px;"></div>
+          </div>
+        </div>
+      </div>
+      <div class="gjm-hero">
+        <div class="gjm-wrap" style="padding-top:16px;">
+          <div class="gjm-sk" style="width:260px;height:24px;background:rgba(231,176,222,0.22);border-radius:999px;"></div>
+          <div class="gjm-sk" style="width:min(520px,90%);height:44px;margin-top:18px;background:rgba(255,255,255,0.16);"></div>
+          <div class="gjm-sk" style="width:min(420px,80%);height:44px;margin-top:10px;background:rgba(255,255,255,0.12);"></div>
+          <div class="gjm-sk" style="width:170px;height:44px;margin-top:24px;background:rgba(255,90,10,0.45);border-radius:999px;"></div>
+        </div>
+      </div>
+      <div class="gjm-wrap">
+        <div class="gjm-sk" style="width:190px;height:24px;margin-top:16px;"></div>
+        <div class="gjm-cats">
+          <div class="gjm-sk" style="height:132px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:132px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:132px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:132px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:132px;background:#fff;border:1px solid #f1dced;"></div>
+        </div>
+        <div class="gjm-sk" style="width:220px;height:24px;margin-top:32px;"></div>
+        <div class="gjm-prods">
+          <div class="gjm-sk" style="height:250px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:250px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:250px;background:#fff;border:1px solid #f1dced;"></div>
+          <div class="gjm-sk" style="height:250px;background:#fff;border:1px solid #f1dced;"></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

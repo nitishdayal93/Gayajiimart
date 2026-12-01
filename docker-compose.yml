@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: gayajiimart_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    # Read secrets securely from the backend/.env file (not checked into version control)
+    # This prevents hardcoding MongoDB connection URIs or JWT secrets inside docker-compose.yml
+    env_file:
+      - ./backend/.env
+    environment:
+      - NODE_ENV=production
+    networks:
+      - gayajiimart-network
+    # Note: MongoDB Atlas is used for DB, so no local MongoDB container is required here.
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      # Only for local Docker testing, we might want to hardcode the API URL to localhost:5000/api
+      # For production, this should be the public API URL.
+      # args:
+      #   VITE_API_URL: "http://localhost:5000/api"
+    container_name: gayajiimart_frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - gayajiimart-network
+
+networks:
+  gayajiimart-network:
+    driver: bridge
