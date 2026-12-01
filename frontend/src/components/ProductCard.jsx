@@ -1,4 +1,4 @@
-git pushimport { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
 import { FiHeart, FiPlus, FiStar } from 'react-icons/fi';
