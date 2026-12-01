@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+git pushimport { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
 import { FiHeart, FiPlus, FiStar } from 'react-icons/fi';
@@ -17,7 +17,7 @@ export default function ProductCard({ product }) {
 
   return (
     <div className="bg-white border border-[#E7B0DE]/70 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-[#FF5A0A] transition-all duration-200 flex flex-col group relative">
-      
+
       {/* Discount Badge */}
       {discountPercent > 0 && (
         <span className="absolute top-2 left-2 z-10 bg-[#FF5A0A] text-white text-[10px] font-black px-1.5 py-0.5 rounded-md shadow-2xs">
@@ -103,11 +103,10 @@ export default function ProductCard({ product }) {
             type="button"
             onClick={() => addToCart(product._id, 1)}
             disabled={isOutOfStock}
-            className={`px-3 py-1.5 rounded-lg font-black text-xs flex items-center gap-1 transition-all shrink-0 ${
-              !isOutOfStock
+            className={`px-3 py-1.5 rounded-lg font-black text-xs flex items-center gap-1 transition-all shrink-0 ${!isOutOfStock
                 ? 'bg-[#FF5A0A] hover:bg-[#E04D05] text-white shadow-2xs active:scale-95'
                 : 'bg-slate-100 text-slate-400 cursor-not-allowed border border-slate-200'
-            }`}
+              }`}
           >
             <FiPlus className="w-3.5 h-3.5" />
             <span>ADD</span>
